@@ -19,6 +19,7 @@ PRD descreve necessidade e resultado do produto (o quê, para quem, comportament
 - ARC-PRD-005: bloqueio visível com alternativas fundamentadas e recomendação; nenhuma decisão implícita do executor.
 
 ## Organização
+A Arcologia é uma skill universal de governança, não um repositório lógico de regras particulares. Fluxo obrigatório: Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação. ADR/PRD do projeto devem estar resolvidos no escopo antes do Gitflex; somente decisões e requisitos universais pertencem a este documento. A skill referencia registros particulares sem importá-los para o seu núcleo. Consulte [isolamento](../projetos/README.md).
 Cada projeto tem identificador estável e índice próprio, com ADRs e PRDs independentes (por exemplo, projetos/PROJ-ID/INDEX.md, adr/ADR-001.md, prd/PRD-001.md). Cada entrada liga fonte oficial e revisão, roadmap do projeto, regras universais aplicáveis, exceções aprovadas e estado. Não copiar conteúdo privado para Arcologia pública. Manter registros específicos em ambiente autorizado (repo privado de origem ou armazenamento privado); no índice público, apenas modelos ou dados expressamente liberados. Aprendizado transversal é abstraído sem transportar dados, segredos ou regras particulares como se fossem universais. Não inventar ADR/PRD de projetos sem fontes; marcar a lacuna, consultar documentação oficial e classificar confirmado/inferido/proposto.
 
 ## Modelo ADR
