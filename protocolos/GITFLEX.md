@@ -7,6 +7,9 @@ Usuário → ADR e PRD → **Gitflex** → Execução → Githubusto → Homolog
 ## Gatilho e objetivo
 Antes de construir, editar ou realizar atividade que altere estado, documente no GitHub. Pedido "faça um Gitflex" significa criar ou atualizar roadmap geral e/ou plano específico, não executar a mudança. Use roadmap oficial existente; se a complexidade exigir, crie sub-roadmap vinculado ao item pai, sem fontes concorrentes. Use Markdown ou formatos textuais não executáveis (JSON, YAML, TXT). Não armazene roteiros de implementação como .ps1, .sh, .bat ou outros executáveis. Trechos técnicos e comandos necessários podem ser descritos como texto, não como automação autorizada.
 
+## Proteção obrigatória ANTI-INFINITO
+Leia [ANTI-INFINITO](ANTI-INFINITO.md) antes de planejar. Meta de zero a três perguntas decisórias por módulo coeso; usar referências completas e decisões existentes para resolver cadeias de decisões subordinadas, explicitando suas consequências. Na fundação, pesquisar referências externas; em maturidade, usar o projeto como referência de produto. Priorizar riscos materiais e passos necessários, sem listas infinitas, microetapas artificiais ou revisões recursivas. Se a meta não for suficiente, parar e explicitar exceção ou replanejamento, sem improvisar. Manter contexto versionado de cada etapa no GitHub oficial ([modelo](../modelos/CONTEXTO-ETAPA.md)), antes da execução e nas transições, bloqueios e encerramento.
+
 ## Fase de planejamento (IA com capacidade de raciocínio)
 1. Ler documentação, código relevante, testes e histórico; confirmar commit, ambiente, dependências e funcionalidades aprovadas. Registrar evidência e distinguir observado, inferido e não verificado.
 2. Definir objetivo finito, exclusões, critérios de aceitação e baseline. Identificar usuários, jornada, acessibilidade, entradas, persistência, integrações, permissões e impacto em consumidores existentes.
@@ -27,7 +30,7 @@ Leia o plano completo e referências antes de alterar. Verifique baseline e pré
 - Casos de teste proporcionais ao risco: caminho feliz, entradas inválidas, regressões relevantes, segurança, recuperação e UX conforme aplicável.
 - Gates explícitos: aprovação do plano quando exigida, implementação, teste, homologação, publicação. Nenhum gate é implícito.
 - Critério de pronto finito: resultado verificável, evidências e registro de pendências; melhorias futuras viram itens separados, não ciclos automáticos.
-- Diário de execução: passo, estado, commit/diff, evidência, decisão e próxima ação prevista.
+- Diário de execução e contexto por etapa: passo, estado, commit/diff, evidência, decisão, pergunta/derivação, referência e próxima ação prevista; link no roadmap. Usar o modelo de contexto e não duplicar fontes.
 
 ## Comentários de código (na futura edição autorizada de cada projeto)
 Inclua referência curta no módulo ou ponto crítico, usando sintaxe nativa de comentário, sem repetição em cada linha: "GITFLEX: antes de editar, consulte AGENTS.md, roadmap, ADR/PRD e plano completo no GitHub oficial; divergência ou falta de decisão => PARE-3." Cite IDs e caminhos relativos pertinentes. Não exponha segredos e não use comentário como substituto da documentação. Regras estáveis devem ter fonte documental; valores de negócio variáveis podem ser configuráveis quando previsto, sem duplicar lógica nem deslocar controles de segurança ao cliente.
