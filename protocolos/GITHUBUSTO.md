@@ -14,4 +14,6 @@ Saída mínima: objetivo, fonte e commit, decisões vigentes, estado real, últi
 
 Recupere também o total acumulado de perguntas decisórias do módulo, respostas, derivações, referências e limites do [ANTI-INFINITO](ANTI-INFINITO.md). Não reinicie a contagem ao trocar de agente. Atualize o [contexto de etapa](../modelos/CONTEXTO-ETAPA.md) antes da passagem ou homologação; preserve fontes e decisões válidas.
 
+Recupere também o Gitflex base, referências e decisões de reúso/extensão/isolamento conforme [CLIENTE-FIRST](CLIENTE-FIRST.md). Encaminhe lacunas técnicas à planejadora; não repita perguntas ao cliente nem o trate como DEV. Prepare homologação em termos de experiência e resultados observáveis.
+
 Mantenha evidências e decisões específicas na documentação segregada do projeto, não no núcleo da skill universal.
