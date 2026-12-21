@@ -1,0 +1,33 @@
+# Gitflex — planejamento orquestrador de tarefas
+ID ARC-GF-001 | apelido oficial: Gitflex | origem: ordem explícita de 2026-12-21
+
+## Gatilho e objetivo
+Antes de construir, editar ou realizar atividade que altere estado, documente no GitHub. Pedido "faça um Gitflex" significa criar ou atualizar roadmap geral e/ou plano específico, não executar a mudança. Use roadmap oficial existente; se a complexidade exigir, crie sub-roadmap vinculado ao item pai, sem fontes concorrentes. Use Markdown ou formatos textuais não executáveis (JSON, YAML, TXT). Não armazene roteiros de implementação como .ps1, .sh, .bat ou outros executáveis. Trechos técnicos e comandos necessários podem ser descritos como texto, não como automação autorizada.
+
+## Fase de planejamento (IA com capacidade de raciocínio)
+1. Ler documentação, código relevante, testes e histórico; confirmar commit, ambiente, dependências e funcionalidades aprovadas. Registrar evidência e distinguir observado, inferido e não verificado.
+2. Definir objetivo finito, exclusões, critérios de aceitação e baseline. Identificar usuários, jornada, acessibilidade, entradas, persistência, integrações, permissões e impacto em consumidores existentes.
+3. Mapear efeitos em arquivos, funções, chamadas, contratos, configurações, dados, interface e testes. Antecipar erros prováveis do executor (arquivo errado, versão antiga, alteração indevida, falha silenciosa, regressão, duplicação, valores vazios e formatos inválidos). Descrever proteção e teste correspondente.
+4. Resolver decisões existentes a partir de ADR/PRD; lacunas de decisão passam por PARE-3. Documentar regra de negócio, motivação, alternativa rejeitada e critérios. Não usar código como única fonte de uma regra.
+5. Escolher menor mudança completa que preserve funcionalidades, reutilize componentes e dispense dependências desnecessárias. Não criar arquitetura para futuros hipotéticos. Se houver alteração visual, exigir captura atual real, proposta fiel e homologação conforme projeto.
+6. Preparar passos ordenados, com resultado esperado e condição de parada. Identificar backup/rollback, isolamento, dados de teste, testes necessários e evidências reaproveitáveis. Registrar autorização para cada gate. Revisar plano procurando ambiguidades; encaminhar à execução somente quando todas as decisões do escopo estiverem resolvidas.
+
+## Contrato do executor
+Leia o plano completo e referências antes de alterar. Verifique baseline e pré-condições. Execute somente passos documentados; não decida uma solução alternativa, não refatore por conveniência, não amplie permissões, não invente arquivos ou testes. Uma saída inesperada não autoriza tentativa extra. Pare, preserve evidências, informe o bloqueio e aguarde instrução registrada. Não contorne limites técnicos nem controles de segurança. Backup, testes e publicação obedecem seus gates próprios. Não execute um comando perigoso simplesmente por estar escrito: segurança e autorização permanecem obrigatórias.
+
+## Modelo textual de plano específico
+- ID / pai / objetivo / estado / responsáveis / fonte e commit de baseline.
+- PRDs e ADRs aplicáveis; funcionalidades preservadas e fora de escopo.
+- Arquivos e símbolos permitidos; efeitos esperados; arquivos proibidos.
+- Dependências existentes, ambiente isolado e backup verificável; rollback definido.
+- Para cada passo: ID, pré-condição, entrada, ação exata (em texto), local, saída esperada, verificação, falha previsível, parada/rollback autorizado, evidência.
+- Casos de teste proporcionais ao risco: caminho feliz, entradas inválidas, regressões relevantes, segurança, recuperação e UX conforme aplicável.
+- Gates explícitos: aprovação do plano quando exigida, implementação, teste, homologação, publicação. Nenhum gate é implícito.
+- Critério de pronto finito: resultado verificável, evidências e registro de pendências; melhorias futuras viram itens separados, não ciclos automáticos.
+- Diário de execução: passo, estado, commit/diff, evidência, decisão e próxima ação prevista.
+
+## Comentários de código (na futura edição autorizada de cada projeto)
+Inclua referência curta no módulo ou ponto crítico, usando sintaxe nativa de comentário, sem repetição em cada linha: "GITFLEX: antes de editar, consulte AGENTS.md, roadmap, ADR/PRD e plano completo no GitHub oficial; divergência ou falta de decisão => PARE-3." Cite IDs e caminhos relativos pertinentes. Não exponha segredos e não use comentário como substituto da documentação. Regras estáveis devem ter fonte documental; valores de negócio variáveis podem ser configuráveis quando previsto, sem duplicar lógica nem deslocar controles de segurança ao cliente.
+
+## Critério de qualidade
+Um executor distinto consegue identificar o que fazer, onde, com quais limites, como verificar e quando parar, sem escolher decisões não previstas. Não declare essa capacidade comprovada até piloto real. Pare quando concluir o objetivo.
