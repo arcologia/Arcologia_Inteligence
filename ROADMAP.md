@@ -1,6 +1,6 @@
 # Roadmap oficial — Arcologia Intelligence
 
-Versão documental 0.2.1 | 2026-12-21.
+Versão documental 0.2.2 (em atualização) | 2026-12-21.
 Fonte: diretrizes explícitas do responsável pelo projeto. Este plano autoriza somente documentação textual da Arcologia, não alterações de produtos, instalação de ferramentas, publicação de dados privados ou execução de scripts.
 
 ## GF-001 — Fundação Gitflex e Githubusto
@@ -31,3 +31,8 @@ Baseline: oito documentos da GF-001 verificados; manter conteúdo compatível e 
 Critérios: ponto de entrada universal; fluxo obrigatório e gates explícitos; Githubusto após execução para reconciliar evidências e também quando houver perda de contexto; ADR/PRD e regras específicas somente no contexto do projeto; referências universais por ID e versão, sem incorporar regras particulares; nenhum dado privado no repositório público; preservação das travas existentes. Homologação em agente real permanece pendente.
 
 Evidência GF-005: SKILL.md e projetos/README.md criados; README, AGENTS, ADR/PRD, Gitflex e Githubusto atualizados e relidos; sequência oficial e isolamento confirmados por inspeção textual. Nenhuma instalação ou alteração em projeto consumidor. Commit anterior à atualização de encerramento: 37b2d469abf637d814aa541e7b8e32a2b949ba54.
+
+## GF-006 — Anti-Infinito e continuidade por etapa
+Estado: documentação em execução. Origem: ordem explícita de 2026-12-21. Baseline: encerramento GF-005, commit 8c8c350637dc88576542aa38867b7f279a4d8938.
+Objetivo finito: reduzir perguntas, planejamento e etapas desnecessárias, priorizar referências completas e persistir contexto de cada etapa no GitHub. Escopo: criar protocolo ANTI-INFINITO e modelo textual de contexto; atualizar SKILL, AGENTS, Gitflex, Githubusto, governança ADR/PRD, índice e isolamento de projetos; reler e registrar evidência. Preservar PARE-3, segurança, autorização, isolamento e fluxo oficial. Não alterar projetos consumidores nem executar piloto.
+Critérios: meta de até três perguntas decisórias por módulo coeso, sem perguntas artificiais ou multiplicação de módulos para contornar a meta; derivação rastreável de decisões subordinadas; referências externas no início e internas como fonte de produto em maturidade; riscos proporcionais, critério de parada e contexto versionado por etapa. Bloqueio genuíno não autoriza improvisação; se três perguntas não bastarem, interromper e explicar exceção ou replanejamento, sem abrir questionário infinito. Sem dados particulares no núcleo público.
