@@ -1,8 +1,8 @@
 # Arcologia Intelligence
-Biblioteca IA-FIRST de inteligência operacional para Vibe Coding. Versão 0.2.0. Conhecimento em texto, com apelidos invocáveis, rastreabilidade e critérios verificáveis.
+Skill universal IA-FIRST de governança global para Vibe Coding. Versão 0.2.1. Conhecimento em texto, com apelidos invocáveis, rastreabilidade e critérios verificáveis.
 
 ## Entrada para agentes
-Comece em [AGENTS.md](AGENTS.md). Leia o [roadmap oficial](ROADMAP.md), o [Gitflex](protocolos/GITFLEX.md) para planejar antes de alterar e o [Githubusto](protocolos/GITHUBUSTO.md) para recuperar contexto.
+Comece em [SKILL.md](SKILL.md), o ponto de entrada universal, e [AGENTS.md](AGENTS.md). Leia o [roadmap oficial](ROADMAP.md), o [Gitflex](protocolos/GITFLEX.md) para planejar antes de alterar e o [Githubusto](protocolos/GITHUBUSTO.md) para recuperar contexto.
 Consulte [UX](padroes/UX.md), [ADR e PRD](governanca/ADR-PRD.md) e [skills complementares](referencias/SKILLS.md).
 
 ## Apelidos
@@ -10,3 +10,7 @@ Gitflex: documentação orquestradora de mudanças. Githubusto: renovação de c
 
 ## Proteção
 Esta edição é pública e contém princípios gerais, não dados privados dos projetos. Documentos específicos são segregados em ambientes autorizados. A versão histórica 0.1.0 existe separadamente; a reconciliação integral e o piloto em projeto real permanecem pendentes. Nenhum executável faz parte desta biblioteca.
+
+## Fluxo oficial
+Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação.
+A skill contém apenas princípios transversais, protocolos e modelos; os documentos particulares ficam no [espaço segregado por projeto](projetos/README.md), preferencialmente na fonte oficial de cada projeto. A skill não é um catálogo de regras de negócio nem um orquestrador executável.
