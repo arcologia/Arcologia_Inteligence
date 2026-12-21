@@ -11,7 +11,9 @@ Modelo universal, não registro de projeto real. Adaptar a estrutura existente s
 - Gitflex base: link, estado preliminar, proposta de experiência e lacunas de produto para o cliente:
 - Contexto necessário: comportamento atual, componentes, restrições, dependências e decisões anteriores:
 - Perguntas decisórias de produto/autorizações do módulo: total acumulado (meta 0–3), questão, resposta confirmada, consequências anunciadas e derivações, justificativa de eventual exceção:
-- Plano autorizado e limites: passos, riscos materiais, backup/rollback, gates:
+- Gitflex de três colunas: revisão/commit e links dos IDs 0/1/2 pertinentes:
+- Pré-checagem do executor: revisão, baseline, parecer PRONTO PARA LIBERAÇÃO ou BLOQUEADO, dúvidas/IDs, evidências, ausência de alterações, decisões da planejadora, rechecagem afetada e liberação aplicável:
+- Plano autorizado e limites: passos da coluna 2, riscos materiais, backup/rollback, gates:
 - Registro de execução: ação realizada, commit/diff, resultado observado, teste novo/reutilizado e evidência:
 - Bloqueios: decisão faltante, responsável (planejadora ou cliente), opções PARE-3 quando aplicável, resposta e referência; não inventar resolução:
 - Githubusto: último estado conciliado, divergências, próximo passo autorizado:
