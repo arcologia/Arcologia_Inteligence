@@ -1,4 +1,9 @@
 # Modelo Gitflex — roadmap de três colunas
+
+## Repositório oficial — proteção de roteamento
+
+Antes de qualquer ação que altere estado, confirme o projeto e o repositório oficial vigente no contexto autorizado, a raiz do checkout, o remoto efetivo de leitura e o destino efetivo de escrita/push, branch e revisão de instruções. Operações por conector devem conferir o identificador exato owner/repo. Se o repositório estiver incorreto, legado, divergente ou inacessível, aplicar PARE-3: somente leitura e relatório à planejadora. Nunca usar um repositório antigo como alternativa, duplicar fonte oficial ou sincronizar alterações de volta sem autorização. Uma migração não autoriza execução ou publicação; preserve gates e dados. Manter referências privadas no ambiente privado.
+
 ID ARC-GF-002 | apelidos: GITFLEX-3C e PRÉ-CHECAGEM | ordem explícita de 2026-12-21.
 
 ## Cabeçalho obrigatório
