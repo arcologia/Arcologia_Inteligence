@@ -1,5 +1,5 @@
 # AGENTS.md — Arcologia Intelligence
-Versão 0.2.3 | 2026-12-21 | Diretrizes explícitas formalizadas; aplicação prática ainda não homologada.
+Versão 0.2.4 | 2026-12-21 | Diretrizes explícitas formalizadas; aplicação prática ainda não homologada.
 
 ## Contrato universal
 Comece em [SKILL.md](SKILL.md). Fluxo obrigatório: Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação. Consulte ADR/PRD antes de elaborar Gitflex; após a execução, use Githubusto para reconciliar contexto e evidências antes da homologação. A perda de contexto também exige Githubusto em qualquer etapa. O núcleo da skill nunca inclui regras particulares: mantenha-as na fonte exclusiva do projeto, conforme [isolamento](projetos/README.md).
@@ -10,6 +10,9 @@ Cliente e beta-tester: define intenção, experiência e consequências aceitáv
 
 ## Trava obrigatória: PARE-3
 Qualquer decisão não prevista, contradição, pré-condição ausente, teste inesperado ou necessidade de improvisar bloqueia a execução afetada. Preserve estado; não tente correções não planejadas. Encaminhe bloqueio estritamente técnico à planejadora, que registra a solução no plano antes da retomada. Se exigir decisão do cliente, explique a consequência em linguagem simples, ofereça três alternativas realmente distintas com benefício, custo/risco e justificativa, marque a recomendada conforme as decisões vigentes. Se só houver uma ou duas alternativas seguras, declare isso, sem inventar opções. Aguarde decisão da parte responsável e registre-a em GitHub antes de retomar; se não puder registrar, permaneça bloqueado. Não repita perguntas resolvidas. Atividades independentes só podem continuar se o plano as autorizar explicitamente.
+
+## GITFLEX-3C e PRÉ-CHECAGEM
+Todo roadmap Gitflex tem exatamente três colunas (0 objetivo, 1 planejamento minucioso, 2 execução determinística), conforme [modelo](modelos/GITFLEX-3-COLUNAS.md). Codex lê todas, verifica somente em leitura e devolve parecer, dúvidas e evidências à conversa planejadora antes de executar. Não alterar estado do produto, corrigir ou iniciar execução na pré-checagem. Planejadora resolve lacunas técnicas e atualiza a revisão; cliente decide consequências de produto e autorizações. Executar somente coluna 2 após parecer sem bloqueios e liberação aplicável à revisão. Não se autoliberar. Mudança material exige revalidação do afetado.
 
 ## CLIENTE-FIRST
 Leia [CLIENTE-FIRST](protocolos/CLIENTE-FIRST.md). Não peça ao usuário escolhas estruturais. Primeiro investigue o que existe, busque referências proporcionais à maturidade, resolva decisões técnicas delegadas e registre Gitflex base; depois consulte o cliente somente sobre lacunas de intenção e consequências relevantes. Não confunda autonomia do planejador com a do executor nem com autorização para ações sensíveis.
