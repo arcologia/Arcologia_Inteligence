@@ -1,0 +1,31 @@
+# ADR e PRD — governança segregada por projeto
+ID ARC-GOV-001 | origem: ordem explícita de 2026-12-21.
+
+PRD descreve necessidade e resultado do produto (o quê, para quem, comportamento e aceitação). ADR descreve decisão técnica e suas razões (como/por quê, alternativas, consequências). Roadmap organiza execução e estado; Gitflex liga os três. Nenhuma regra de negócio ou decisão relevante deve existir apenas hardcoded. Não confundir valor configurável com obrigação de criar infraestrutura desnecessária.
+
+## ADRs universais da Arcologia (decisões formalizadas)
+- ARC-ADR-001: Gitflex antes de alterações; texto não executável; roadmap existente e sub-roadmap quando necessário.
+- ARC-ADR-002: separar planejamento e execução; executor sem decisões não previstas; PARE-3.
+- ARC-ADR-003: Githubusto para recuperar contexto de fontes oficiais.
+- ARC-ADR-004: preservar comportamento existente, menor mudança completa, gates de segurança e evidência.
+- ARC-ADR-005: PRD e ADR segregados por projeto, referências universais reutilizadas; comentário de código remete à documentação.
+- ARC-ADR-006: normalização por tipo na entrada e validação confiável antes da persistência; evitar restrições arbitrárias sem enfraquecer segurança.
+
+## PRDs universais da Arcologia
+- ARC-PRD-001: base IA-FIRST consultável por apelidos, IDs, gatilhos, limites e critérios de pronto.
+- ARC-PRD-002: UX de baixo esforço, escaneável, intuitiva, progressiva, acessível e amigável.
+- ARC-PRD-003: autopreenchimento autorizado, tolerante e revisável; armazenamento correto e seguro.
+- ARC-PRD-004: retomada contínua entre agentes sem decisões perdidas nem tarefas repetidas indevidamente.
+- ARC-PRD-005: bloqueio visível com alternativas fundamentadas e recomendação; nenhuma decisão implícita do executor.
+
+## Organização
+Cada projeto tem identificador estável e índice próprio, com ADRs e PRDs independentes (por exemplo, projetos/PROJ-ID/INDEX.md, adr/ADR-001.md, prd/PRD-001.md). Cada entrada liga fonte oficial e revisão, roadmap do projeto, regras universais aplicáveis, exceções aprovadas e estado. Não copiar conteúdo privado para Arcologia pública. Manter registros específicos em ambiente autorizado (repo privado de origem ou armazenamento privado); no índice público, apenas modelos ou dados expressamente liberados. Aprendizado transversal é abstraído sem transportar dados, segredos ou regras particulares como se fossem universais. Não inventar ADR/PRD de projetos sem fontes; marcar a lacuna, consultar documentação oficial e classificar confirmado/inferido/proposto.
+
+## Modelo ADR
+ID; projeto; título; estado (proposto/aceito/substituído/rejeitado); data e fonte; contexto; decisão; alternativas e motivos; consequências e riscos; compatibilidade; testes/evidências; PRD e roadmap relacionados; substitui/substituído por.
+
+## Modelo PRD
+ID; projeto; título; problema e público; objetivo e exclusões; jornadas e estados; requisitos funcionais e não funcionais; regras de dados e UX; critérios verificáveis; dependências; fontes; estado (proposto/aprovado/implementado/testado/homologado/publicado, com evidências separadas); ADRs e roadmap; alterações e decisão humana.
+
+## Inventário
+Catalogar projetos ativos, arquivados e desconhecidos sem presumir status; consultar fonte canônica por projeto e separar decisão de recomendação. A coleta integral dos registros particulares depende de acesso e local privado autorizado. Esta documentação não homologa nenhum produto.
