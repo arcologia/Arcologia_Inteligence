@@ -1,6 +1,6 @@
 # Roadmap oficial — Arcologia Intelligence
 
-Versão documental 0.2.3 (em atualização) | 2026-12-21.
+Versão documental 0.2.3 | 2026-12-21.
 Fonte: diretrizes explícitas do responsável pelo projeto. Este plano autoriza somente documentação textual da Arcologia, não alterações de produtos, instalação de ferramentas, publicação de dados privados ou execução de scripts.
 
 ## GF-001 — Fundação Gitflex e Githubusto
@@ -40,6 +40,8 @@ Critérios: meta de até três perguntas decisórias por módulo coeso, sem perg
 Evidência GF-006: dois arquivos novos, sete documentos integrados, nove arquivos relidos no remoto e presença dos requisitos confirmada por inspeção textual. Commit anterior ao encerramento: 4c6933ed24f8acb1f0f29911af3df77365316012. Nenhum projeto consumidor alterado; sem teste prático com agente executor.
 
 ## GF-007 — Cliente e beta-tester, nunca DEV
-Estado: documentação em execução. Origem: ordem explícita de 2026-12-21. Baseline: GF-006 encerrado no commit 831ae6c48c9f09d93977e95f55558d613e3a3327.
+Estado: documentação concluída e relida no GitHub; piloto e homologação prática pendentes. Origem: ordem explícita de 2026-12-21. Baseline: GF-006 encerrado no commit 831ae6c48c9f09d93977e95f55558d613e3a3327.
 Objetivo: transferir decisões estruturais para a IA planejadora, consultar o cliente somente após investigar e preparar Gitflex base, promover reaproveitamento e referências. Escopo: criar protocolo CLIENTE-FIRST; alinhar SKILL, AGENTS, Gitflex, Anti-Infinito, ADR/PRD, modelo de contexto, README e Githubusto; verificar e registrar. Preservar fluxo, separação de papéis, limites, PARE-3, autorização e privacidade. Nenhum projeto consumidor alterado.
 Critérios: cliente decide necessidades, experiência e consequências materiais, nunca detalhes de engenharia; planejador resolve decisões técnicas dentro do escopo delegado, documenta ADR e Gitflex, compara reaproveitamento versus isolamento e pesquisa referências proporcionais à maturidade; Gitflex base preliminar antes de perguntas, finalizado após respostas; executor continua estritamente limitado ao plano; bloqueio técnico retorna ao planejador, não ao cliente como DEV. Contexto e evidências persistidos. Homologação prática pendente.
+
+Evidência GF-007: protocolo CLIENTE-FIRST criado; oito documentos integrados; nove arquivos relidos e requisitos confirmados por inspeção textual. Commit anterior ao encerramento: 8ed7d8f3b3fe8a66210dac09d5f6736fd7af071d. Nenhum projeto consumidor alterado, sem piloto prático.
