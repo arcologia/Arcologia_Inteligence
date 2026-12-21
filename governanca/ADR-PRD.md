@@ -13,6 +13,8 @@ PRD descreve necessidade e resultado do produto (o quê, para quem, comportament
 
 - ARC-ADR-007: ANTI-INFINITO; derivar decisões subordinadas de referências e respostas explícitas, limitar perguntas e planejamento ao necessário; preservar contexto textual por etapa no GitHub oficial.
 
+- ARC-ADR-008: CLIENTE-FIRST; planejadora decide engenharia no escopo delegado, documenta referências e reúso/extensão/isolamento, prepara Gitflex base antes de perguntas; executor não improvisa.
+
 ## PRDs universais da Arcologia
 - ARC-PRD-001: base IA-FIRST consultável por apelidos, IDs, gatilhos, limites e critérios de pronto.
 - ARC-PRD-002: UX de baixo esforço, escaneável, intuitiva, progressiva, acessível e amigável.
@@ -23,11 +25,13 @@ PRD descreve necessidade e resultado do produto (o quê, para quem, comportament
 - ARC-PRD-006: meta de zero a três perguntas decisórias por módulo funcional, sem omitir decisões materiais; planejamento finito e referências proporcionais à maturidade do projeto.
 - ARC-PRD-007: contexto de cada etapa recuperável por outro agente, incluindo decisões, fontes, evidências e próxima ação autorizada.
 
+- ARC-PRD-008: cliente e beta-tester interage apenas em termos de necessidades, experiência, consequências materiais e homologação; não precisa decidir estruturas técnicas.
+
 ## Organização
-A Arcologia é uma skill universal de governança, não um repositório lógico de regras particulares. Fluxo obrigatório: Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação. ADR/PRD do projeto devem estar resolvidos no escopo antes do Gitflex; somente decisões e requisitos universais pertencem a este documento. A skill referencia registros particulares sem importá-los para o seu núcleo. Consulte [isolamento](../projetos/README.md).
+A Arcologia é uma skill universal de governança, não um repositório lógico de regras particulares. Fluxo obrigatório: Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação. ADR/PRD preliminares orientam Gitflex base; refinamentos de produto e decisões técnicas devem estar resolvidos e registrados antes da execução; somente decisões e requisitos universais pertencem a este documento. A skill referencia registros particulares sem importá-los para o seu núcleo. Consulte [isolamento](../projetos/README.md).
 Cada projeto tem identificador estável e índice próprio, com ADRs e PRDs independentes (por exemplo, projetos/PROJ-ID/INDEX.md, adr/ADR-001.md, prd/PRD-001.md). Cada entrada liga fonte oficial e revisão, roadmap do projeto, regras universais aplicáveis, exceções aprovadas e estado. Não copiar conteúdo privado para Arcologia pública. Manter registros específicos em ambiente autorizado (repo privado de origem ou armazenamento privado); no índice público, apenas modelos ou dados expressamente liberados. Aprendizado transversal é abstraído sem transportar dados, segredos ou regras particulares como se fossem universais. Não inventar ADR/PRD de projetos sem fontes; marcar a lacuna, consultar documentação oficial e classificar confirmado/inferido/proposto.
 
-Aplicar [ANTI-INFINITO](../protocolos/ANTI-INFINITO.md) ao elicitar requisitos e decisões. Registrar consequências das escolhas e referenciar o [contexto de etapa](../modelos/CONTEXTO-ETAPA.md) sem duplicar o conteúdo canônico de ADR/PRD.
+Aplicar [CLIENTE-FIRST](../protocolos/CLIENTE-FIRST.md): ADR técnico é responsabilidade da planejadora; PRD traduz intenção e consequências relevantes para o cliente. Aplicar [ANTI-INFINITO](../protocolos/ANTI-INFINITO.md) ao elicitar requisitos e decisões. Registrar consequências das escolhas e referenciar o [contexto de etapa](../modelos/CONTEXTO-ETAPA.md) sem duplicar o conteúdo canônico de ADR/PRD.
 
 ## Modelo ADR
 ID; projeto; título; estado (proposto/aceito/substituído/rejeitado); data e fonte; contexto; decisão; alternativas e motivos; consequências e riscos; compatibilidade; testes/evidências; PRD e roadmap relacionados; substitui/substituído por.
