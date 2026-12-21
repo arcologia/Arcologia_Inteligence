@@ -1,6 +1,6 @@
 # Roadmap oficial — Arcologia Intelligence
 
-Versão documental 0.2.2 | 2026-12-21.
+Versão documental 0.2.3 (em atualização) | 2026-12-21.
 Fonte: diretrizes explícitas do responsável pelo projeto. Este plano autoriza somente documentação textual da Arcologia, não alterações de produtos, instalação de ferramentas, publicação de dados privados ou execução de scripts.
 
 ## GF-001 — Fundação Gitflex e Githubusto
@@ -38,3 +38,8 @@ Objetivo finito: reduzir perguntas, planejamento e etapas desnecessárias, prior
 Critérios: meta de até três perguntas decisórias por módulo coeso, sem perguntas artificiais ou multiplicação de módulos para contornar a meta; derivação rastreável de decisões subordinadas; referências externas no início e internas como fonte de produto em maturidade; riscos proporcionais, critério de parada e contexto versionado por etapa. Bloqueio genuíno não autoriza improvisação; se três perguntas não bastarem, interromper e explicar exceção ou replanejamento, sem abrir questionário infinito. Sem dados particulares no núcleo público.
 
 Evidência GF-006: dois arquivos novos, sete documentos integrados, nove arquivos relidos no remoto e presença dos requisitos confirmada por inspeção textual. Commit anterior ao encerramento: 4c6933ed24f8acb1f0f29911af3df77365316012. Nenhum projeto consumidor alterado; sem teste prático com agente executor.
+
+## GF-007 — Cliente e beta-tester, nunca DEV
+Estado: documentação em execução. Origem: ordem explícita de 2026-12-21. Baseline: GF-006 encerrado no commit 831ae6c48c9f09d93977e95f55558d613e3a3327.
+Objetivo: transferir decisões estruturais para a IA planejadora, consultar o cliente somente após investigar e preparar Gitflex base, promover reaproveitamento e referências. Escopo: criar protocolo CLIENTE-FIRST; alinhar SKILL, AGENTS, Gitflex, Anti-Infinito, ADR/PRD, modelo de contexto, README e Githubusto; verificar e registrar. Preservar fluxo, separação de papéis, limites, PARE-3, autorização e privacidade. Nenhum projeto consumidor alterado.
+Critérios: cliente decide necessidades, experiência e consequências materiais, nunca detalhes de engenharia; planejador resolve decisões técnicas dentro do escopo delegado, documenta ADR e Gitflex, compara reaproveitamento versus isolamento e pesquisa referências proporcionais à maturidade; Gitflex base preliminar antes de perguntas, finalizado após respostas; executor continua estritamente limitado ao plano; bloqueio técnico retorna ao planejador, não ao cliente como DEV. Contexto e evidências persistidos. Homologação prática pendente.
