@@ -1,7 +1,8 @@
 # AGENTS.md — Arcologia Intelligence
-Versão 0.2.0 | 2026-12-21 | Diretrizes explícitas formalizadas; aplicação prática ainda não homologada.
+Versão 0.2.1 | 2026-12-21 | Diretrizes explícitas formalizadas; aplicação prática ainda não homologada.
 
 ## Contrato universal
+Comece em [SKILL.md](SKILL.md). Fluxo obrigatório: Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação. Consulte ADR/PRD antes de elaborar Gitflex; após a execução, use Githubusto para reconciliar contexto e evidências antes da homologação. A perda de contexto também exige Githubusto em qualquer etapa. O núcleo da skill nunca inclui regras particulares: mantenha-as na fonte exclusiva do projeto, conforme [isolamento](projetos/README.md).
 IA-FIRST: conhecimento em texto, com IDs estáveis, apelidos, gatilhos, fontes, ações e critérios verificáveis. Consulte [Roadmap](ROADMAP.md), [Gitflex](protocolos/GITFLEX.md), [Githubusto](protocolos/GITHUBUSTO.md), [UX](padroes/UX.md), [ADR/PRD](governanca/ADR-PRD.md) e [Skills](referencias/SKILLS.md). Antes de editar um projeto, leia também suas instruções locais, ADRs, PRDs, roadmap vigente e o plano específico completo. Confirme repositório, branch, commit e ambiente efetivos. Se o GitHub ou documentos obrigatórios estiverem inacessíveis, não edite.
 
 ## Papéis
