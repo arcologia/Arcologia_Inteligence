@@ -1,6 +1,9 @@
 # Gitflex — planejamento orquestrador de tarefas
 ID ARC-GF-001 | apelido oficial: Gitflex | origem: ordem explícita de 2026-12-21
 
+## Posição no fluxo universal
+Usuário → ADR e PRD → **Gitflex** → Execução → Githubusto → Homologação. Antes de elaborar o plano, identifique e registre requisitos e decisões específicos no contexto do projeto; lacunas passam por PARE-3. O Gitflex particular fica na fonte oficial ou no espaço exclusivo do projeto, nunca no núcleo da skill. Após execução, Githubusto reconcilia evidências antes da homologação.
+
 ## Gatilho e objetivo
 Antes de construir, editar ou realizar atividade que altere estado, documente no GitHub. Pedido "faça um Gitflex" significa criar ou atualizar roadmap geral e/ou plano específico, não executar a mudança. Use roadmap oficial existente; se a complexidade exigir, crie sub-roadmap vinculado ao item pai, sem fontes concorrentes. Use Markdown ou formatos textuais não executáveis (JSON, YAML, TXT). Não armazene roteiros de implementação como .ps1, .sh, .bat ou outros executáveis. Trechos técnicos e comandos necessários podem ser descritos como texto, não como automação autorizada.
 
