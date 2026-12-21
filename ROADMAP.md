@@ -1,6 +1,6 @@
 # Roadmap oficial — Arcologia Intelligence
 
-Versão documental 0.2.3 | 2026-12-21.
+Versão documental 0.2.4 (em atualização) | 2026-12-21.
 Fonte: diretrizes explícitas do responsável pelo projeto. Este plano autoriza somente documentação textual da Arcologia, não alterações de produtos, instalação de ferramentas, publicação de dados privados ou execução de scripts.
 
 ## GF-001 — Fundação Gitflex e Githubusto
@@ -45,3 +45,14 @@ Objetivo: transferir decisões estruturais para a IA planejadora, consultar o cl
 Critérios: cliente decide necessidades, experiência e consequências materiais, nunca detalhes de engenharia; planejador resolve decisões técnicas dentro do escopo delegado, documenta ADR e Gitflex, compara reaproveitamento versus isolamento e pesquisa referências proporcionais à maturidade; Gitflex base preliminar antes de perguntas, finalizado após respostas; executor continua estritamente limitado ao plano; bloqueio técnico retorna ao planejador, não ao cliente como DEV. Contexto e evidências persistidos. Homologação prática pendente.
 
 Evidência GF-007: protocolo CLIENTE-FIRST criado; oito documentos integrados; nove arquivos relidos e requisitos confirmados por inspeção textual. Commit anterior ao encerramento: 8ed7d8f3b3fe8a66210dac09d5f6736fd7af071d. Nenhum projeto consumidor alterado, sem piloto prático.
+
+## GF-008 — Gitflex 3 colunas e pré-checagem do executor
+Estado: documentação em execução. Origem: ordem explícita do cliente de 2026-12-21. Baseline: GF-007, commit c5ae2050d656d4415184361c06038adcde4cd4fc. Escopo exclusivamente documental da skill universal.
+
+| Coluna 0 — Objetivo | Coluna 1 — Planejamento | Coluna 2 — Execução |
+|---|---|---|
+| GF-008.1 Formalizar três colunas e pré-checagem | Preservar CLIENTE-FIRST, ANTI-INFINITO, PARE-3 e fluxo oficial. Criar modelo Markdown de exatamente três colunas; separar objetivo, raciocínio técnico e comandos de execução; registrar critérios e portão de pré-checagem somente leitura. | Criar modelos/GITFLEX-3-COLUNAS.md com tabela 0/1/2 e contrato de pré-checagem; atualizar protocolos/GITFLEX.md; conferir formato e ausência de autorização implícita. |
+| GF-008.2 Integrar regra universal | Alinhar pontos de entrada, ADR/PRD, continuidade e contexto sem alterar regras particulares. A planejadora resolve dúvidas técnicas; o cliente decide somente consequências de produto e autorizações. | Atualizar SKILL.md, AGENTS.md, protocolos/CLIENTE-FIRST.md, protocolos/GITHUBUSTO.md, governanca/ADR-PRD.md, modelos/CONTEXTO-ETAPA.md e README.md; registrar contexto da etapa. |
+| GF-008.3 Verificar e encerrar | Reler arquivos e confirmar três colunas, pré-checagem antes de alterações, retorno de dúvidas, revisão e autorização vinculadas à versão do plano. Não declarar teste Codex real. | Consultar arquivos no GitHub, registrar resultado no contexto e ROADMAP.md, encerrar documentação. |
+
+Critério de pronto: modelo e regra integrados, contexto versionado e verificação textual concluída. Nenhum projeto consumidor alterado; piloto pendente. A pré-checagem documental desta atualização cabe ao agente presente, não equivale a execução/teste pelo Codex. Não executar código nem instalar ferramentas.
