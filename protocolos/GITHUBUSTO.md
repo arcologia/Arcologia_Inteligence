@@ -16,4 +16,6 @@ Recupere também o total acumulado de perguntas decisórias do módulo, resposta
 
 Recupere também o Gitflex base, referências e decisões de reúso/extensão/isolamento conforme [CLIENTE-FIRST](CLIENTE-FIRST.md). Encaminhe lacunas técnicas à planejadora; não repita perguntas ao cliente nem o trate como DEV. Prepare homologação em termos de experiência e resultados observáveis.
 
+Recupere as três colunas, revisão do Gitflex, parecer de PRÉ-CHECAGEM e autorização correspondente conforme [modelo](../modelos/GITFLEX-3-COLUNAS.md). Se faltar parecer sem bloqueios ou liberação da revisão, não retomar execução. Revalidar somente mudanças materiais e impactos.
+
 Mantenha evidências e decisões específicas na documentação segregada do projeto, não no núcleo da skill universal.
