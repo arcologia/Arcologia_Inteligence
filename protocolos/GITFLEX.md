@@ -2,7 +2,7 @@
 ID ARC-GF-001 | apelido oficial: Gitflex | origem: ordem explícita de 2026-12-21
 
 ## Posição no fluxo universal
-Usuário → ADR e PRD → **Gitflex** → Execução → Githubusto → Homologação. Antes de elaborar o plano, identifique e registre requisitos e decisões específicos no contexto do projeto; lacunas passam por PARE-3. O Gitflex particular fica na fonte oficial ou no espaço exclusivo do projeto, nunca no núcleo da skill. Após execução, Githubusto reconcilia evidências antes da homologação.
+Usuário → ADR e PRD → **Gitflex** → Execução → Githubusto → Homologação. Antes de elaborar o plano, identifique e registre requisitos e decisões específicos no contexto do projeto; lacunas técnicas são resolvidas pela planejadora; lacunas materiais de produto passam por PARE-3 após Gitflex base. O Gitflex particular fica na fonte oficial ou no espaço exclusivo do projeto, nunca no núcleo da skill. Após execução, Githubusto reconcilia evidências antes da homologação.
 
 ## Gatilho e objetivo
 Antes de construir, editar ou realizar atividade que altere estado, documente no GitHub. Pedido "faça um Gitflex" significa criar ou atualizar roadmap geral e/ou plano específico, não executar a mudança. Use roadmap oficial existente; se a complexidade exigir, crie sub-roadmap vinculado ao item pai, sem fontes concorrentes. Use Markdown ou formatos textuais não executáveis (JSON, YAML, TXT). Não armazene roteiros de implementação como .ps1, .sh, .bat ou outros executáveis. Trechos técnicos e comandos necessários podem ser descritos como texto, não como automação autorizada.
@@ -10,20 +10,23 @@ Antes de construir, editar ou realizar atividade que altere estado, documente no
 ## Proteção obrigatória ANTI-INFINITO
 Leia [ANTI-INFINITO](ANTI-INFINITO.md) antes de planejar. Meta de zero a três perguntas decisórias por módulo coeso; usar referências completas e decisões existentes para resolver cadeias de decisões subordinadas, explicitando suas consequências. Na fundação, pesquisar referências externas; em maturidade, usar o projeto como referência de produto. Priorizar riscos materiais e passos necessários, sem listas infinitas, microetapas artificiais ou revisões recursivas. Se a meta não for suficiente, parar e explicitar exceção ou replanejamento, sem improvisar. Manter contexto versionado de cada etapa no GitHub oficial ([modelo](../modelos/CONTEXTO-ETAPA.md)), antes da execução e nas transições, bloqueios e encerramento.
 
+## CLIENTE-FIRST e Gitflex base
+Aplicar [CLIENTE-FIRST](CLIENTE-FIRST.md): investigar antes de consultar o cliente, avaliar reúso direto, extensão ou isolamento e pesquisar projetos existentes conforme maturidade. Registrar ADR/PRD preliminares e Gitflex base no GitHub; somente depois apresentar proposta e lacunas de produto. Resolver as decisões estruturais dentro do escopo delegado sem pedir que o cliente atue como DEV. Refinar e finalizar antes de executar; se faltar acesso ou autorização, informar sem simular plano completo.
+
 ## Fase de planejamento (IA com capacidade de raciocínio)
 1. Ler documentação, código relevante, testes e histórico; confirmar commit, ambiente, dependências e funcionalidades aprovadas. Registrar evidência e distinguir observado, inferido e não verificado.
 2. Definir objetivo finito, exclusões, critérios de aceitação e baseline. Identificar usuários, jornada, acessibilidade, entradas, persistência, integrações, permissões e impacto em consumidores existentes.
 3. Mapear efeitos em arquivos, funções, chamadas, contratos, configurações, dados, interface e testes. Antecipar erros prováveis do executor (arquivo errado, versão antiga, alteração indevida, falha silenciosa, regressão, duplicação, valores vazios e formatos inválidos). Descrever proteção e teste correspondente.
-4. Resolver decisões existentes a partir de ADR/PRD; lacunas de decisão passam por PARE-3. Documentar regra de negócio, motivação, alternativa rejeitada e critérios. Não usar código como única fonte de uma regra.
-5. Escolher menor mudança completa que preserve funcionalidades, reutilize componentes e dispense dependências desnecessárias. Não criar arquitetura para futuros hipotéticos. Se houver alteração visual, exigir captura atual real, proposta fiel e homologação conforme projeto.
+4. Resolver decisões existentes a partir de ADR/PRD; lacunas técnicas retornam à planejadora; lacunas de produto passam por PARE-3 em linguagem de cliente. Documentar regra de negócio, motivação, alternativa rejeitada e critérios. Não usar código como única fonte de uma regra.
+5. Escolher menor mudança completa que preserve funcionalidades; documentar reúso, extensão ou isolamento e a justificativa, consultar referências relevantes e dispensar dependências desnecessárias. Não criar arquitetura para futuros hipotéticos. Se houver alteração visual, exigir captura atual real, proposta fiel e homologação conforme projeto.
 6. Preparar passos ordenados, com resultado esperado e condição de parada. Identificar backup/rollback, isolamento, dados de teste, testes necessários e evidências reaproveitáveis. Registrar autorização para cada gate. Revisar plano procurando ambiguidades; encaminhar à execução somente quando todas as decisões do escopo estiverem resolvidas.
 
 ## Contrato do executor
-Leia o plano completo e referências antes de alterar. Verifique baseline e pré-condições. Execute somente passos documentados; não decida uma solução alternativa, não refatore por conveniência, não amplie permissões, não invente arquivos ou testes. Uma saída inesperada não autoriza tentativa extra. Pare, preserve evidências, informe o bloqueio e aguarde instrução registrada. Não contorne limites técnicos nem controles de segurança. Backup, testes e publicação obedecem seus gates próprios. Não execute um comando perigoso simplesmente por estar escrito: segurança e autorização permanecem obrigatórias.
+Leia o plano completo e referências antes de alterar. Verifique baseline e pré-condições. Execute somente passos documentados; não decida uma solução alternativa, não refatore por conveniência, não amplie permissões, não invente arquivos ou testes. Uma saída inesperada não autoriza tentativa extra. Pare, preserve evidências e informe o bloqueio à planejadora; somente decisões de produto ou autorizações materiais são escaladas ao cliente. Aguarde instrução registrada. Não contorne limites técnicos nem controles de segurança. Backup, testes e publicação obedecem seus gates próprios. Não execute um comando perigoso simplesmente por estar escrito: segurança e autorização permanecem obrigatórias.
 
 ## Modelo textual de plano específico
 - ID / pai / objetivo / estado / responsáveis / fonte e commit de baseline.
-- PRDs e ADRs aplicáveis; funcionalidades preservadas e fora de escopo.
+- PRDs e ADRs aplicáveis; funcionalidades preservadas e fora de escopo; referências consultadas e decisão de reúso/extensão/isolamento; lacunas de produto do Gitflex base.
 - Arquivos e símbolos permitidos; efeitos esperados; arquivos proibidos.
 - Dependências existentes, ambiente isolado e backup verificável; rollback definido.
 - Para cada passo: ID, pré-condição, entrada, ação exata (em texto), local, saída esperada, verificação, falha previsível, parada/rollback autorizado, evidência.
