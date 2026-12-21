@@ -1,6 +1,6 @@
 # Roadmap oficial — Arcologia Intelligence
 
-Versão documental 0.2.1 (em atualização) | 2026-12-21.
+Versão documental 0.2.1 | 2026-12-21.
 Fonte: diretrizes explícitas do responsável pelo projeto. Este plano autoriza somente documentação textual da Arcologia, não alterações de produtos, instalação de ferramentas, publicação de dados privados ou execução de scripts.
 
 ## GF-001 — Fundação Gitflex e Githubusto
@@ -25,7 +25,9 @@ Se acesso, autorização ou evidência falhar, interromper a etapa afetada e reg
 - GF-004: consolidar técnicas comprovadas e lições aprendidas, sem converter hipóteses em regras.
 
 ## GF-005 — Arcologia como skill universal
-Estado: em execução documental. Ordem explícita de 2026-12-21.
+Estado: documentação concluída e relida no GitHub; homologação prática pendente. Ordem explícita de 2026-12-21.
 Objetivo: separar a skill universal da documentação particular e fixar a sequência Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação.
 Baseline: oito documentos da GF-001 verificados; manter conteúdo compatível e histórico Git. Escopo: criar SKILL.md portátil na raiz; ajustar README, AGENTS, governança e protocolos; criar índice de isolamento de projetos sem conteúdo particular; reler arquivos e atualizar estado. Não alterar projetos consumidores, permissões, executar scripts ou instalar a skill.
 Critérios: ponto de entrada universal; fluxo obrigatório e gates explícitos; Githubusto após execução para reconciliar evidências e também quando houver perda de contexto; ADR/PRD e regras específicas somente no contexto do projeto; referências universais por ID e versão, sem incorporar regras particulares; nenhum dado privado no repositório público; preservação das travas existentes. Homologação em agente real permanece pendente.
+
+Evidência GF-005: SKILL.md e projetos/README.md criados; README, AGENTS, ADR/PRD, Gitflex e Githubusto atualizados e relidos; sequência oficial e isolamento confirmados por inspeção textual. Nenhuma instalação ou alteração em projeto consumidor. Commit anterior à atualização de encerramento: 37b2d469abf637d814aa541e7b8e32a2b949ba54.
