@@ -15,6 +15,8 @@ PRD descreve necessidade e resultado do produto (o quê, para quem, comportament
 
 - ARC-ADR-008: CLIENTE-FIRST; planejadora decide engenharia no escopo delegado, documenta referências e reúso/extensão/isolamento, prepara Gitflex base antes de perguntas; executor não improvisa.
 
+- ARC-ADR-009: GITFLEX-3C; exatamente três colunas 0 objetivo, 1 planejamento minucioso, 2 execução determinística; pré-checagem somente leitura e liberação vinculada à revisão antes da execução.
+
 ## PRDs universais da Arcologia
 - ARC-PRD-001: base IA-FIRST consultável por apelidos, IDs, gatilhos, limites e critérios de pronto.
 - ARC-PRD-002: UX de baixo esforço, escaneável, intuitiva, progressiva, acessível e amigável.
@@ -26,6 +28,8 @@ PRD descreve necessidade e resultado do produto (o quê, para quem, comportament
 - ARC-PRD-007: contexto de cada etapa recuperável por outro agente, incluindo decisões, fontes, evidências e próxima ação autorizada.
 
 - ARC-PRD-008: cliente e beta-tester interage apenas em termos de necessidades, experiência, consequências materiais e homologação; não precisa decidir estruturas técnicas.
+
+- ARC-PRD-009: Codex devolve dúvidas, divergências e parecer antes de implementar; planejadora resolve e registra revisão; executor não decide nem se autolibera.
 
 ## Organização
 A Arcologia é uma skill universal de governança, não um repositório lógico de regras particulares. Fluxo obrigatório: Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação. ADR/PRD preliminares orientam Gitflex base; refinamentos de produto e decisões técnicas devem estar resolvidos e registrados antes da execução; somente decisões e requisitos universais pertencem a este documento. A skill referencia registros particulares sem importá-los para o seu núcleo. Consulte [isolamento](../projetos/README.md).
