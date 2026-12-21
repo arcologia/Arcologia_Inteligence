@@ -8,5 +8,6 @@ Estrutura recomendada por projeto, no repositório oficial de preferência ou em
 - ROADMAP.md: planejamento geral.
 - gitflex/: sub-roadmaps específicos quando necessários.
 - registros/: evidências, Githubusto e homologações.
+- contextos/<modulo>/<etapa>.md: contexto textual de cada etapa, com índice no roadmap; use estrutura equivalente existente e [modelo universal](../modelos/CONTEXTO-ETAPA.md). Atualizar em transições, decisões, bloqueios e passagem entre agentes. Não duplicar ADR/PRD nem guardar dados privados no núcleo público.
 
 Cada projeto referencia a skill universal por URL, versão/revisão e IDs aplicáveis; não copie indiscriminadamente regras de outros projetos. Não duplique fontes canônicas. Como este repositório é público, somente conteúdo explicitamente autorizado para divulgação pode ser armazenado aqui; dados particulares ficam no ambiente apropriado. Este índice não contém documentação de nenhum projeto real.
