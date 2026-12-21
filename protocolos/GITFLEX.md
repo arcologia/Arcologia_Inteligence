@@ -7,6 +7,12 @@ Usuário → ADR e PRD → **Gitflex** → Execução → Githubusto → Homolog
 ## Gatilho e objetivo
 Antes de construir, editar ou realizar atividade que altere estado, documente no GitHub. Pedido "faça um Gitflex" significa criar ou atualizar roadmap geral e/ou plano específico, não executar a mudança. Use roadmap oficial existente; se a complexidade exigir, crie sub-roadmap vinculado ao item pai, sem fontes concorrentes. Use Markdown ou formatos textuais não executáveis (JSON, YAML, TXT). Não armazene roteiros de implementação como .ps1, .sh, .bat ou outros executáveis. Trechos técnicos e comandos necessários podem ser descritos como texto, não como automação autorizada.
 
+## GITFLEX-3C — estrutura obrigatória
+Todo Gitflex geral ou específico deve ser um roadmap textual de exatamente três colunas numeradas: 0 Objetivo, 1 Planejamento minucioso da IA planejadora, 2 Execução ordenada e determinística do Codex. Use [modelo oficial](../modelos/GITFLEX-3-COLUNAS.md). A coluna 0 fixa o resultado; a 1 concentra investigação, decisões, referências, riscos e solução detalhada; a 2 contém exclusivamente passos concretos de execução, entradas, saídas esperadas e verificação. O executor lê todas, mas executa somente a 2 após liberação. Vincule por IDs e referências versionadas, sem quarta coluna. Planejamento preliminar segue a mesma estrutura, com lacunas explícitas e execução bloqueada.
+
+## PRÉ-CHECAGEM obrigatória do Codex
+Antes de alterar qualquer estado do produto, o executor confere somente em leitura a revisão do Gitflex, baseline, escopo, dependências, consistência das três colunas, instruções, testes, backup/rollback e autorizações. Devolve à conversa de planejamento parecer PRONTO PARA LIBERAÇÃO ou BLOQUEADO, com dúvidas, IDs, evidências e confirmação de nenhuma alteração. Não corrige, instala, edita, faz commit ou executa a coluna 2 nessa fase. A planejadora resolve dúvidas técnicas aqui e atualiza GitHub; o cliente decide apenas produto e autorizações materiais. Rechecar somente mudanças e impactos relevantes. O executor não se autolibera: execução exige parecer sem bloqueios e autorização aplicável à revisão conferida. Registrar parecer e liberação no contexto pela parte autorizada; durante execução, nova divergência implica parada, não improvisação. Seguir [modelo](../modelos/GITFLEX-3-COLUNAS.md).
+
 ## Proteção obrigatória ANTI-INFINITO
 Leia [ANTI-INFINITO](ANTI-INFINITO.md) antes de planejar. Meta de zero a três perguntas decisórias por módulo coeso; usar referências completas e decisões existentes para resolver cadeias de decisões subordinadas, explicitando suas consequências. Na fundação, pesquisar referências externas; em maturidade, usar o projeto como referência de produto. Priorizar riscos materiais e passos necessários, sem listas infinitas, microetapas artificiais ou revisões recursivas. Se a meta não for suficiente, parar e explicitar exceção ou replanejamento, sem improvisar. Manter contexto versionado de cada etapa no GitHub oficial ([modelo](../modelos/CONTEXTO-ETAPA.md)), antes da execução e nas transições, bloqueios e encerramento.
 
@@ -24,7 +30,7 @@ Aplicar [CLIENTE-FIRST](CLIENTE-FIRST.md): investigar antes de consultar o clien
 ## Contrato do executor
 Leia o plano completo e referências antes de alterar. Verifique baseline e pré-condições. Execute somente passos documentados; não decida uma solução alternativa, não refatore por conveniência, não amplie permissões, não invente arquivos ou testes. Uma saída inesperada não autoriza tentativa extra. Pare, preserve evidências e informe o bloqueio à planejadora; somente decisões de produto ou autorizações materiais são escaladas ao cliente. Aguarde instrução registrada. Não contorne limites técnicos nem controles de segurança. Backup, testes e publicação obedecem seus gates próprios. Não execute um comando perigoso simplesmente por estar escrito: segurança e autorização permanecem obrigatórias.
 
-## Modelo textual de plano específico
+## Conteúdo do modelo textual (organizar nas três colunas e cabeçalho/contexto)
 - ID / pai / objetivo / estado / responsáveis / fonte e commit de baseline.
 - PRDs e ADRs aplicáveis; funcionalidades preservadas e fora de escopo; referências consultadas e decisão de reúso/extensão/isolamento; lacunas de produto do Gitflex base.
 - Arquivos e símbolos permitidos; efeitos esperados; arquivos proibidos.
