@@ -1,0 +1,32 @@
+---
+name: arcologia-inteligence
+description: Skill universal IA-FIRST de governança de projetos. Use ao receber uma demanda, planejar ou executar alterações, recuperar contexto, homologar resultados ou invocar Gitflex ou Githubusto. Não contém regras de negócio de projetos.
+---
+
+# Arcologia Intelligence
+Versão documental 0.2.1. Uma skill de governança global baseada nas preferências e no método de trabalho do usuário, portátil entre projetos, agentes e ferramentas. O núcleo é universal; documentação de produto e decisões específicas pertencem ao projeto consumidor, não à skill.
+
+## Fluxo obrigatório
+Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação.
+
+| Etapa | Responsabilidade | Saída exigida antes de avançar |
+|---|---|---|
+| Usuário | Define objetivo, restrições e decisões de produto | Demanda compreendida; decisões faltantes explicitadas |
+| ADR e PRD | Planejador consulta e registra requisitos e decisões no projeto | Referências vigentes, lacunas resolvidas, escopo finito |
+| Gitflex | Planejador prepara roteiro textual no GitHub do projeto | Plano com baseline, passos, riscos, testes, rollback e gates |
+| Execução | Executor segue exclusivamente plano autorizado | Evidências, alterações delimitadas e registro do estado real |
+| Githubusto | Agente reconcilia contexto, fontes, estado, evidências e pendências | Relatório de continuidade consistente com o GitHub; sem decisão inventada |
+| Homologação | Usuário decide se o resultado atende ao objetivo | Aprovação ou correção registrada; publicação somente sob autorização aplicável |
+
+Githubusto também pode interromper qualquer etapa quando houver perda de contexto; após recuperação, retomar a etapa pendente. Se homologação exigir correção, retornar às decisões pertinentes, atualizar ADR/PRD e Gitflex antes da nova execução. Não iniciar novos ciclos sem objetivo autorizado.
+
+## Como aplicar
+1. Identifique projeto, fonte oficial, revisão da skill e contexto atual. Leia [AGENTS.md](AGENTS.md).
+2. Consulte [governança ADR/PRD](governanca/ADR-PRD.md), [Gitflex](protocolos/GITFLEX.md), [Githubusto](protocolos/GITHUBUSTO.md), [UX](padroes/UX.md) e, quando pertinente, [referências](referencias/SKILLS.md).
+3. Mantenha decisões particulares no espaço exclusivo do projeto. Não use as regras de outro projeto como requisitos. Transfira apenas princípios universais e aprendizado generalizado, sem dados particulares. A skill não é um orquestrador executável nem concede permissões.
+4. Preserve o que funciona. Não improvise, amplie escopo, repita trabalho sem justificativa ou crie dependências desnecessárias. Projete para experiência intuitiva, acessível e de baixo esforço.
+5. PARE-3: diante de decisão não prevista, suspenda execução afetada; explique bloqueio, apresente três opções viáveis quando existirem, recomende com fundamento e registre decisão antes de retomar. Não invente opções inseguras.
+6. Diferencie proposta, implementação, teste, homologação e publicação. Não declare sucesso sem evidência. Encerre no critério de pronto.
+
+## Limites de conhecimento
+O núcleo inclui somente método, preferências transversais, protocolos, critérios e modelos. A documentação específica permanece segregada por projeto em seu repositório oficial ou em área dedicada e autorizada; mesmo se compartilhar repositório, nunca integrar o conteúdo particular ao corpo da skill. Veja [isolamento](projetos/README.md). Sem acesso à fonte exigida, não execute alterações.
