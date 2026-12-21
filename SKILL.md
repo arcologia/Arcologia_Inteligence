@@ -4,7 +4,7 @@ description: Skill universal IA-FIRST de governança de projetos. Use ao receber
 ---
 
 # Arcologia Intelligence
-Versão documental 0.2.1. Uma skill de governança global baseada nas preferências e no método de trabalho do usuário, portátil entre projetos, agentes e ferramentas. O núcleo é universal; documentação de produto e decisões específicas pertencem ao projeto consumidor, não à skill.
+Versão documental 0.2.2. Uma skill de governança global baseada nas preferências e no método de trabalho do usuário, portátil entre projetos, agentes e ferramentas. O núcleo é universal; documentação de produto e decisões específicas pertencem ao projeto consumidor, não à skill.
 
 ## Fluxo obrigatório
 Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação.
@@ -27,6 +27,9 @@ Githubusto também pode interromper qualquer etapa quando houver perda de contex
 4. Preserve o que funciona. Não improvise, amplie escopo, repita trabalho sem justificativa ou crie dependências desnecessárias. Projete para experiência intuitiva, acessível e de baixo esforço.
 5. PARE-3: diante de decisão não prevista, suspenda execução afetada; explique bloqueio, apresente três opções viáveis quando existirem, recomende com fundamento e registre decisão antes de retomar. Não invente opções inseguras.
 6. Diferencie proposta, implementação, teste, homologação e publicação. Não declare sucesso sem evidência. Encerre no critério de pronto.
+
+## Proteção Anti-Infinito
+Aplicar [ANTI-INFINITO](protocolos/ANTI-INFINITO.md) antes de formular perguntas ou elaborar Gitflex: meta de zero a três perguntas decisórias por módulo funcional coeso; derivar decisões subordinadas comprováveis de respostas e referências; não repetir decisões existentes. Na fundação, buscar referências externas completas; à medida que o projeto amadurece, usar o próprio projeto como referência de produto. Planejamento e testes proporcionais a riscos materiais; parar no objetivo finito. Não inventar decisões para cumprir a meta: bloquear e replanejar ou explicitar exceção. Registrar contexto de cada etapa no GitHub oficial do projeto usando [modelo](modelos/CONTEXTO-ETAPA.md); Githubusto recupera esse contexto. Não criar microetapas nem módulos artificiais para contornar limites.
 
 ## Limites de conhecimento
 O núcleo inclui somente método, preferências transversais, protocolos, critérios e modelos. A documentação específica permanece segregada por projeto em seu repositório oficial ou em área dedicada e autorizada; mesmo se compartilhar repositório, nunca integrar o conteúdo particular ao corpo da skill. Veja [isolamento](projetos/README.md). Sem acesso à fonte exigida, não execute alterações.
