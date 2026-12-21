@@ -1,6 +1,6 @@
 # Roadmap oficial — Arcologia Intelligence
 
-Versão documental 0.2.4 (em atualização) | 2026-12-21.
+Versão documental 0.2.4 | 2026-12-21.
 Fonte: diretrizes explícitas do responsável pelo projeto. Este plano autoriza somente documentação textual da Arcologia, não alterações de produtos, instalação de ferramentas, publicação de dados privados ou execução de scripts.
 
 ## GF-001 — Fundação Gitflex e Githubusto
@@ -47,7 +47,7 @@ Critérios: cliente decide necessidades, experiência e consequências materiais
 Evidência GF-007: protocolo CLIENTE-FIRST criado; oito documentos integrados; nove arquivos relidos e requisitos confirmados por inspeção textual. Commit anterior ao encerramento: 8ed7d8f3b3fe8a66210dac09d5f6736fd7af071d. Nenhum projeto consumidor alterado, sem piloto prático.
 
 ## GF-008 — Gitflex 3 colunas e pré-checagem do executor
-Estado: documentação em execução. Origem: ordem explícita do cliente de 2026-12-21. Baseline: GF-007, commit c5ae2050d656d4415184361c06038adcde4cd4fc. Escopo exclusivamente documental da skill universal.
+Estado: documentação concluída e relida; piloto e homologação prática pendentes. Origem: ordem explícita do cliente de 2026-12-21. Baseline: GF-007, commit c5ae2050d656d4415184361c06038adcde4cd4fc. Escopo exclusivamente documental da skill universal.
 
 | Coluna 0 — Objetivo | Coluna 1 — Planejamento | Coluna 2 — Execução |
 |---|---|---|
@@ -56,3 +56,5 @@ Estado: documentação em execução. Origem: ordem explícita do cliente de 202
 | GF-008.3 Verificar e encerrar | Reler arquivos e confirmar três colunas, pré-checagem antes de alterações, retorno de dúvidas, revisão e autorização vinculadas à versão do plano. Não declarar teste Codex real. | Consultar arquivos no GitHub, registrar resultado no contexto e ROADMAP.md, encerrar documentação. |
 
 Critério de pronto: modelo e regra integrados, contexto versionado e verificação textual concluída. Nenhum projeto consumidor alterado; piloto pendente. A pré-checagem documental desta atualização cabe ao agente presente, não equivale a execução/teste pelo Codex. Não executar código nem instalar ferramentas.
+
+Evidência GF-008: modelo de três colunas e oito documentos integrados verificados por releitura; [contexto da etapa](contextos/GF-008/01-documentacao.md) registrado. Sem execução real do Codex, sem alterações em projeto consumidor. Commit anterior ao registro de contexto: 697bc695fb3c2c453d205c13848fe4796fc5c599.
