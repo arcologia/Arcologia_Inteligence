@@ -1,5 +1,5 @@
 # Arcologia Intelligence
-Skill universal IA-FIRST de governança global para Vibe Coding. Versão 0.2.2. Conhecimento em texto, com apelidos invocáveis, rastreabilidade e critérios verificáveis.
+Skill universal IA-FIRST de governança global para Vibe Coding. Versão 0.2.3. Conhecimento em texto, com apelidos invocáveis, rastreabilidade e critérios verificáveis.
 
 ## Entrada para agentes
 Comece em [SKILL.md](SKILL.md), o ponto de entrada universal, e [AGENTS.md](AGENTS.md). Leia o [roadmap oficial](ROADMAP.md), o [Gitflex](protocolos/GITFLEX.md) para planejar antes de alterar e o [Githubusto](protocolos/GITHUBUSTO.md) para recuperar contexto.
@@ -17,3 +17,6 @@ A skill contém apenas princípios transversais, protocolos e modelos; os docume
 
 ## Proteção Anti-Infinito
 [ANTI-INFINITO](protocolos/ANTI-INFINITO.md): meta de 0–3 perguntas decisórias por módulo, decisões derivadas rastreáveis, referências progressivas e planejamento finito. [Modelo de contexto de etapa](modelos/CONTEXTO-ETAPA.md): registro persistente no GitHub oficial de cada projeto para continuidade via Githubusto.
+
+## Cliente e beta-tester
+[CLIENTE-FIRST](protocolos/CLIENTE-FIRST.md): a IA planejadora resolve engenharia, pesquisa referências e avalia reúso/extensão/isolamento. Gitflex base precede perguntas de refinamento. Cliente define necessidades e homologa; executor segue o plano sem improvisar.
