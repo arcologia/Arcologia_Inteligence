@@ -11,6 +11,9 @@ O usuário expressa necessidades, objetivos, experiência desejada, restrições
 4. Somente então dirigir-se ao cliente, mostrando a proposta em linguagem de produto e o que ainda falta para atender à intenção. Aplicar ANTI-INFINITO: zero a três perguntas de alto impacto por módulo, sem transferir escolhas técnicas. Se não houver lacuna material, não inventar pergunta; apresentar proposta e respeitar gate de autorização aplicável. Se uma investigação estiver bloqueada por acesso ou autorização, explicar o bloqueio sem fingir que Gitflex base está pronto.
 5. Registrar feedback, completar PRD/ADR e atualizar Gitflex e contexto da etapa antes de encaminhar à execução. Preservar fluxo oficial Usuário → ADR e PRD → Gitflex → Execução → Githubusto → Homologação; a revisão do Gitflex base é refinamento do planejamento, não novo ciclo obrigatório.
 
+## Separação e pré-checagem
+O Gitflex base e final obedecem ao [modelo de três colunas](../modelos/GITFLEX-3-COLUNAS.md): objetivo do cliente, planejamento técnico minucioso e execução determinística. Codex devolve parecer e dúvidas em somente leitura antes de implementar; a planejadora resolve questões técnicas nesta conversa, atualiza o GitHub e encaminha a revisão para checagem e liberação aplicável. Não escalar escolhas estruturais ao cliente. Nenhuma autoliberação do executor.
+
 ## REUSO-PRIMEIRO
 Inventariar componentes, funções, contratos, estilos, dados, serviços e testes relevantes do projeto. Comparar: reutilização direta, extensão compatível e construção isolada. Preferir a menor solução completa, sem duplicar regras nem refatorar sem necessidade. Isolar quando fronteiras, segurança, compatibilidade ou risco de regressão justificarem. Não forçar reúso que aumente acoplamento ou comprometa o que funciona. Documentar decisão, evidência, impacto, dependências e alternativas rejeitadas no ADR/Gitflex; não perguntar ao cliente qual estratégia estrutural adotar.
 
